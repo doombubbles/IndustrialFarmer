@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.16] - 2026-12-01
+
+- Fixed for v58
+
 ## [1.0.15] - 2025-08-27
 
 - Fixed for v50
@@ -70,7 +74,8 @@ NOTE: This release requires Mod Helper v3.0, see the main page for stable downlo
 
 - Updated for Mod Helper 3.0
 
-[unreleased]: https://github.com/doombubbles/IndustrialFarmer/compare/1.0.15...HEAD
+[unreleased]: https://github.com/doombubbles/IndustrialFarmer/compare/1.0.16...HEAD
+[1.0.16]: https://github.com/doombubbles/IndustrialFarmer/compare/1.0.15...1.0.16
 [1.0.15]: https://github.com/doombubbles/IndustrialFarmer/compare/1.0.14...1.0.15
 [1.0.14]: https://github.com/doombubbles/IndustrialFarmer/compare/1.0.13...1.0.14
 [1.0.13]: https://github.com/doombubbles/IndustrialFarmer/compare/1.0.12...1.0.13

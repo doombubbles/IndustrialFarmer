@@ -153,7 +153,7 @@ public class Levels
         public override void ApplyUpgrade(TowerModel towerModel)
         {
             towerModel.AddBehavior(new DiscountZoneModel("", .1f, 1,
-                IndustrialFarmer.IndustrialFarmerDiscount, false, 6, 0, "", "", TowerType.BananaFarm, "", false,
+                IndustrialFarmer.IndustrialFarmerDiscount, false, 6, 0, "", "", TowerType.BananaFarm, "", null, false,
                 false));
         }
     }

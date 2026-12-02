@@ -2,8 +2,8 @@
 
 public static class ModHelperData
 {
-    public const string WorksOnVersion = "50.0";
-    public const string Version = "1.0.15";
+    public const string WorksOnVersion = "58.0";
+    public const string Version = "1.0.16";
     public const string Name = "Industrial Farmer";
 
     public const string Description =
